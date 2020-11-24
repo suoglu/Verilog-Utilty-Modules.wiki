@@ -1,0 +1,1 @@
+Simple button debouncers. Allows capture of button press on rising or falling edge. Modules tested on [Digilent Basys 3](https://reference.digilentinc.com/reference/programmable-logic/basys-3/reference-manual).
